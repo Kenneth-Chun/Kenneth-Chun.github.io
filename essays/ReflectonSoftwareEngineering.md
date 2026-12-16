@@ -12,7 +12,7 @@ labels:
   - Computer Science
 ---
 
-<img width="300px" class="rounded-4 float-start" src="../img/project/branch.png">
+<img width="300px" class="rounded-4 float-start pe-4" src="../img/project/branch.png">
 
 ## Introduction
 
