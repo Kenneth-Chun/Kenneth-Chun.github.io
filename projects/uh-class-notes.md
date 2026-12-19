@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/project/uh-class-notes.png
+image: img/project/Hawaii_Warriors_logo.svg.webp
 title: "UH Class Notes"
 date: 2026-12-18
 published: true
