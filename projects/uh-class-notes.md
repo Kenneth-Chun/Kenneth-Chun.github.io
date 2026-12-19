@@ -27,4 +27,10 @@ As a core contributor, I developed the application's note creation page and impl
 
 This project taught me how to effectively collaborate on a shared codebase. Beyond just writing code, I gained practical experience coordinating implementation details across a team, managing Git workflows, and integrating database features in a real-world, multi-developer environment rather than working on isolated assignments.
 
-Source: [uh-class-notes/uh-class-notes](https://github.com/uh-class-notes/uh-class-notes) | [Project Board](https://github.com/uh-class-notes/uh-class-notes/projects) | [Deployed App](https://uh-class-notes.vercel.app/)
+## Links
+
+<div class="d-flex flex-wrap gap-2 mt-3">
+  <a class="btn btn-outline-dark" href="https://github.com/uh-class-notes/uh-class-notes">Organization GitHub Repository</a>
+  <a class="btn btn-outline-dark" href="https://github.com/uh-class-notes/uh-class-notes/projects">Project Board</a>
+  <a class="btn btn-outline-dark" href="https://uh-class-notes.vercel.app/">Deployed Application</a>
+</div>
