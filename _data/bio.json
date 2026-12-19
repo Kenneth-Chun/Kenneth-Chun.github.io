@@ -4,13 +4,13 @@
     "label": "Student",
     "picture": "https://github.com/Kenneth-Chun.png",
     "email": "kjgc@hawaii.edu",
-    "phone": "000-000-0000",
+    "phone": "",
     "website": "https://kenneth-chun.github.io/",
     "summary": "I am studying for a B.S. in Computer Science in the Department of Information and Computer Sciences at the University of Hawaii. I expect to graduate in Spring, 2028.",
     "location": { "address": "", "postalCode": "96822", "city": "Honolulu", "countryCode": "USA", "region": "Hawaii" },
     "profiles": [
-      { "network": "github", "username": "Kenneth-Chun", "url": "http://github.com/Kenneth-Chun" },
-      { "network": "linkedin", "username": "Kenneth Chun", "url": "http://linkedin.com/in/kenneth-chun-11bab0431" }
+      { "network": "github", "username": "Kenneth-Chun", "url": "https://github.com/Kenneth-Chun" },
+      { "network": "linkedin", "username": "Kenneth Chun", "url": "https://linkedin.com/in/kenneth-chun-11bab0431" }
     ]
   },
   "interests": [

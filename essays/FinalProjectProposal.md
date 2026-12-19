@@ -10,8 +10,6 @@ labels:
   - Nextjs
 ---
 
-# Final Project Proposal: Mānoa Happenings
-
 ## Overview
 
 **The Problem:**  
@@ -44,5 +42,4 @@ Mānoa Happenings is a event aggregation application designed for the UH Mānoa 
 
 ---
 
-*AI used for structure the proposal*
-*AI improve sentence structure*
+*AI used for structure of the proposal. AI used to improve sentence structure.*

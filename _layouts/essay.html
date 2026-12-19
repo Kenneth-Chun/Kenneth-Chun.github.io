@@ -6,5 +6,17 @@ layout: home
   <h1 class="display-4">{{ page.title }}</h1>
   <span class="date">{{ page.date | date_to_string }}</span>
   <hr>
-  {{ content }}
+  <style>
+    .essay-content img {
+      display: block !important;
+      float: none !important;
+      max-width: 300px;
+      height: auto;
+      margin: 0 auto 1.5rem !important;
+      padding: 0 !important;
+    }
+  </style>
+  <div class="essay-content">
+    {{ content }}
+  </div>
 </div>
